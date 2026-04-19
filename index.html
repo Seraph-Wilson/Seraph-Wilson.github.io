@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Elite Games Hub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #020617;
+            --accent: #00f2ff;
+            --purple: #7000ff;
+            --gold: #fbbf24;
+        }
+
+        /* Keep everything on one screen, no scrolling */
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: var(--bg);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* The Sparkly Button */
+        .sparkle-btn {
+            width: 110px;
+            height: 110px;
+            background: linear-gradient(45deg, var(--accent), var(--purple));
+            border: none;
+            border-radius: 50%;
+            box-shadow: 0 0 25px var(--accent), inset 0 0 15px white;
+            cursor: pointer;
+            font-size: 40px;
+            animation: pulse 2s infinite;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 20px var(--accent); }
+            50% { transform: scale(1.1); box-shadow: 0 0 40px var(--accent), 0 0 50px var(--purple); }
+            100% { transform: scale(1); box-shadow: 0 0 20px var(--accent); }
+        }
+
+        /* Glittery 'Games' Text */
+        .glitter-text {
+            margin-top: 15px;
+            font-family: 'Great Vibes', cursive;
+            font-size: 48px;
+            background: linear-gradient(to bottom, #fff, var(--gold), #fff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 8px var(--gold));
+        }
+    </style>
+</head>
+<body>
+
+    <div style="text-align: center;">
+        <button class="sparkle-btn" onclick="alert('Step 1 Complete!')">
+            ✨
+        </button>
+        <div class="glitter-text">Games</div>
+    </div>
+
+</body>
+</html>
